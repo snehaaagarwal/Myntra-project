@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" rel="stylesheet">
+
+        
+        <meta charset="UTF-8">
+        <title>Myntra</title>
+        
+            
+               
+    </head>
+    <body>
+        <div class="main">
+            <div class="header">
+                <div class="logo">
+                    <img src="images/2.jpeg" width="65" height="65"/>
+                </div>
+                <div class="item1">
+                    <div class="jaipur">
+                        <a href="#" class="a1">All</a>
+                        <div class="dropp">
+                            <div class="mumbai">
+                                <a href="#" class="a2">Dresses</a>
+                                <a href="#" class="a2">Footwear</a>
+                                <a href="#" class="a2">Handbags</a>
+                                <a href="#" class="a2">Sportswear</a>
+                                <a href="#" class="a2">Trendy</a>
+                                
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                    
+    
+                
+                <div class="item2">
+                    <div class="delhi">
+                        <a href="#" class="a3">Men</a>
+                        <div class="droppp">
+                            <div class="chennai">
+                                <a href="#" class="a4">T-shirt</a>
+                                <a href="#" class="a4">Pants</a>
+                                <a href="#" class="a4">Shoes</a>
+                                <a href="#" class="a4">Innerwear</a>
+                                <a href="#" class="a4">Festive & Indian Wear</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item3">
+                    <div class="Mp">
+                    <a href="#" class="a5">Women</a>
+                    <div class="drop4">
+                        <div class="uttarakhand">
+                            <a href="#" class="a6">Belts</a>
+                            <a href="#" class="a6">Scarfs</a>
+                            <a href="#" class="a6">Kurtas & Suits</a>
+                            <a href="#" class="a6">Watches</a>
+                            <a href="#" class="a6">Jumpsuits</a>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                <div class="item4">
+                    <div class="kerala">
+                        <a href="#" class="a7">Kids</a>
+                        <div class="drop5">
+                            <div class="ap">
+                                <a href="#" class="a8">Bodysuits</a>
+                                 <a href="#" class="a8">Rompers</a>
+                                  <a href="#" class="a8">Activity Toys</a>
+                                   <a href="#" class="a8">Soft Toys</a>
+                                    <a href="#" class="a8">Bath care</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item5">
+                    <div class="gujarat">
+                        <a href="#" class="a9">Home</a>
+                        <div class="drop6">
+                            <div class="jk">
+                                <a href="#" class="a10">Bed Runners</a>
+                                <a href="#" class="a10">Aromas & Candles</a>
+                                <a href="#" class="a10">Fountains</a>
+                                <a href="#" class="a10">Floor Lamps</a>
+                                <a href="#" class="a10">Carpets</a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item6">
+                    <div class="assam">
+                        <a href="#" class="a11">Beauty</a>
+                        <div class="drop7">
+                            <div class="sikkim">
+                                <a href="#" class="a12">Serum</a>
+                                <a href="#" class="a12">Sunscream</a>
+                                <a href="#" class="a12">Lipstick</a>
+                                <a href="#" class="a12">Blush</a>
+                                <a href="#" class="a12">Face moisturizer</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="item7">
+                    <div class="gangtok">
+                        <a href="#" class="a13">Genz</a>
+                        <div class="drop8">
+                            <div class="punjab">
+                                <a href="#" class="a14">co-ord sets under ₹799 </a>
+                                <a href="#" class="a14">Footwear under ₹599</a>
+                                <a href="#" class="a14">Skincare under ₹999</a>
+                                <a href="#" class="a14">Fragrances under ₹399</a>
+                                <a href="#" class="a14">Accessories under ₹499</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                
+                <div class="item8">
+                    
+                    <input list="products" id="search" placeholder="Search for products,brands and more">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <datalist id="products">
+    
+                
+            
+            <option value="Shoes">Shoes</option>
+            <option value="Mens Wear">Mens Wear</option>
+            <option value="Womens Wear">Womens Wear</option>
+            <option value="Kids Wear">Kids Wear</option>
+            <option value="Jewellery">Jewellery</option>
+        
+                
+            </datalist>
+            </div>
+                
+
+                
+       
+
+        <div class="option2">
+            <div class="profile">
+           <a href="#" class="a">Profile <i class="fa-regular fa-user"></i>
+            
+        </a>
+       
+        <div class="dropdown">
+            <div class="seventeen">
+                <div class="welcome">Welcome</div>
+                <div class="to">To access account and manage orders</div>
+
+            <button onclick="location.href='login.html'">Login/Signup</button>
+        </div>
+        </div>
+        </div>
+    
+       
+
+
+             <a href="wish.html" class="b">Wishlist <i class="fa-regular fa-heart"></i></a>
+            <a href="bag.html" class="c">Bag<i class="fa-solid fa-bag-shopping"></i></a>
+        </div>
+        </div>
+        </div>
+
+        
+        <div class="main1">
+            <div class="first">Flat ₹500 OFF
+                <div class="second">On your 1st purchase via<img src="images/3.jpeg" width="30" height="30"/>App!
+                </div>
+                 
+                </div>
+            </div>
+            <div class="main2">
+                <div class="row1">
+                    
+                    <img class="img.box" src="images/4.jpeg" width="80%" height="400px"/>
+                     <img class="img.box" src="images/2.0.jpeg" width="80%" height="400px"/>
+                    
+                </div>
+                <div class="row2">
+                    <div class="third">HANDBAGS</div>
+                    <div class="fourth">Min.60% OFF</div>
+                </div>
+               
+            </div>
+            <div class="page2">LUXE Grand Reduction Deals 
+                <div class="s">
+                    <div class="c"><img src="images/5.jpeg" width="200px" height="200px"/></div>
+                    <div class="c"><img src="images/6.jpeg"width="200px" height="200px"/></div>
+                    <div class="c"><img src="images/7.jpeg"width="200px" height="200px"/></div>
+                    <div class="c"><img src="images/8.jpeg"width="200px" height="200px"/></div>
+                    <div class="c"><img src="images/9.jpeg"width="200px" height="200px"/></div>
+                    <div class="c"><img src="images/10.jpeg"width="200px" height="200px"/></div>
+                </div>
+                <div class="d">
+                   <div class="e">
+                        <div class="f">Flat 50% OFF</div>
+                         <div class="f">Upto 30% OFF</div>
+                <div class="f">Buy 1 Get 1 Free</div>
+                <div class="f">Flat 20% OFF</div>
+                <div class="f">Upto 60% OFF</div>
+                <div class="f">Min.10% OFF</div>
+
+                    </div>
+                </div>
+               
+            </div>
+            <div class="page3">Winter Wear Collection
+                <div class="g">
+                    <div class="h"><img src="images/hoodies.jpeg" width="200px" height="200px"/></div>
+                    <div class="h"><img src="images/sweaters.jpeg"width="200px" height="200px"/></div>
+                    <div class="h"><img src="images/overcoat.jpeg"width="200px" height="200px"/></div>
+                    <div class="h"><img src="images/cardigan.jpeg"width="200px" height="200px"/></div>
+                    <div class="h"><img src="images/jackets.jpeg"width="200px" height="200px"/></div>
+                    <div class="h"><img src="images/muffler.jpeg"width="200px" height="200px"/></div>
+                
+
+                </div>
+                <div class="i">
+                    <div class="j">
+                        <div class="k">HOODIES</div>
+                         <div class="k">SWEATERS</div>
+                <div class="k">OVERCOAT</div>
+                <div class="k">CARDIGAN</div>
+                <div class="k">JACKET</div>
+                <div class="k">MUFFLER</div>
+
+                    </div>
+                </div>
+            </div>
+            <div class="page4">Shop By Categories
+                <div class="l">
+                    <div class="m"><img src="images/ethnic wear.jpeg" width="200px" height="200px"/></div>
+                    <div class="m"><img src="images/casual wear.jpeg" width="200px" height="200px"/></div>
+                    <div class="m"><img src="images/formal wear.jpeg" width="200px" height="200px"/></div>
+                    <div class="m"><img src="images/dresses.jpeg" width="200px" height="200px"/></div>
+                    <div class="m"><img src="images/pjs.jpeg" width="200px" height="200px"/></div>
+                    <div class="m"><img src="images/skirt.jpeg" width="200px" height="200px"/></div>
+                </div>
+                
+                <div class="n">
+                    <div class="o">
+                <div class="p">Ethnic Wear</div>
+                <div class="p">Casual Wear</div>
+                <div class="p">Formal Wear</div>
+                <div class="p">Dresses</div>
+                <div class="p">Sleep Wear</div>
+                <div class="p">Skirts</div>
+                    </div>
+                </div>
+                
+                <div class="q">
+                    <div class="r"><img src="images/eyewear.jpeg" width="200px" height="200px"/></div>
+                    <div class="r"><img src="images/home decor.jpeg" width="200px" height="200px"/></div>
+                    <div class="r"><img src="images/heels.jpeg" width="200px" height="200px"/></div>
+                    <div class="r"><img src="images/shoes.jpeg" width="200px" height="200px"/></div>
+                    <div class="r"><img src="images/handbags.jpeg" width="200px" height="200px"/></div>
+                    <div class="r"><img src="images/suitcase.jpeg" width="200px" height="200px"/></div>
+
+                </div>
+
+                 <div class="t">
+                    <div class="u">
+                <div class="v">Eye Wear</div>
+                <div class="v">Home Decor</div>
+                <div class="v">Heels</div>
+                <div class="v">Shoes</div>
+                <div class="v">Handbags</div>
+                <div class="v">Suitcases</div>
+                    </div>
+                </div>
+                
+
+            </div>
+            <div class="page5">Myntra-Online Shopping Store 
+                <div class="jan">
+                    <div class="march">
+                    <div class="feb">Tell Your Online Shopping Experience</div>
+                    <div class="feb">Email us at myntra@gmail.com</div>
+                    <div class="feb">Contact us at 12345678xx</div>
+                    </div>
+
+                    
+                    <div class="april">
+                     <div class="may"><img src="images/playstore.jpeg" width="100px" height="50px"/></div>
+                        <div class="may"><img src="images/apple.jpeg" width="100px" height="50px"/></div>
+                
+               
+                </div>
+                
+                    
+                        
+               </div> 
+                
+            </div>
+            
+        
+    </body>
+</html>
