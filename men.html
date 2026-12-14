@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Men - Fashion</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff;
+        }
+
+        .header {
+            height: 80px;
+
+            display: flex;
+            align-items: center;
+
+            padding: 0 40px;
+
+            border-bottom: 1px solid #ddd;
+
+            gap: 35px;
+        }
+
+
+        .logo {
+            font-size: 25px;
+
+            font-weight: bold;
+
+            color: #ff3f6c;
+        }
+
+
+        .navigation {
+            display: flex;
+
+            gap: 25px;
+        }
+
+
+        .navigation a {
+            text-decoration: none;
+
+            color: #282c3f;
+
+            font-size: 14px;
+
+            font-weight: bold;
+        }
+
+
+        .navigation a:hover {
+            color: #ff3f6c;
+        }
+
+
+        .search {
+            margin-left: auto;
+        }
+
+
+        .search input {
+            width: 300px;
+
+            padding: 12px 15px;
+
+            border: none;
+
+            background: #f5f5f6;
+
+            outline: none;
+        }
+
+        .title {
+            padding: 35px 50px 20px;
+        }
+
+
+        .title h1 {
+            margin: 0;
+
+            font-size: 28px;
+
+            color: #282c3f;
+        }
+
+
+        .title p {
+            color: #696e79;
+
+            font-size: 14px;
+        }
+
+        .sub-category {
+            display: flex;
+
+            gap: 15px;
+
+            padding: 10px 50px 25px;
+        }
+
+
+        .sub-category a {
+            text-decoration: none;
+
+            color: #282c3f;
+
+            border: 1px solid #ddd;
+
+            padding: 10px 18px;
+
+            border-radius: 20px;
+
+            font-size: 13px;
+        }
+
+
+        .sub-category a:hover {
+            border-color: #ff3f6c;
+
+            color: #ff3f6c;
+        }
+
+        .main {
+            display: flex;
+
+            padding: 25px 50px;
+
+            border-top: 1px solid #eee;
+        }
+
+        .filter {
+            width: 230px;
+
+            padding-right: 30px;
+
+            border-right: 1px solid #eee;
+        }
+
+
+        .filter h3 {
+            font-size: 14px;
+
+            margin-bottom: 25px;
+        }
+
+
+        .filter-box {
+            padding: 18px 0;
+
+            border-bottom: 1px solid #eee;
+        }
+
+
+        .filter-box h4 {
+            margin-top: 0;
+
+            font-size: 13px;
+        }
+
+
+        .filter-box label {
+            display: block;
+
+            margin: 12px 0;
+
+            color: #555;
+
+            font-size: 13px;
+        }
+
+        .products {
+            flex: 1;
+
+            padding-left: 30px;
+        }
+
+
+        .products-top {
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            margin-bottom: 20px;
+        }
+
+
+        .products-top h2 {
+            font-size: 18px;
+        }
+
+
+        .sort {
+            padding: 10px;
+
+            border: 1px solid #ddd;
+
+            background: white;
+        }
+
+        .product-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 20px;
+        }
+
+        .product-card {
+            position: relative;
+
+            border: 1px solid #eee;
+
+            background: white;
+
+            transition: 0.2s;
+        }
+
+
+        .product-card:hover {
+            box-shadow:
+                0 4px 15px rgba(0,0,0,0.15);
+        }
+
+
+        .product-card img {
+            width: 100%;
+
+            height: 260px;
+
+            object-fit: cover;
+        }
+
+
+        .product-info {
+            padding: 12px;
+        }
+
+
+        .product-info h3 {
+            margin: 0 0 5px;
+
+            font-size: 14px;
+        }
+
+
+        .product-info p {
+            margin: 5px 0;
+
+            color: #696e79;
+
+            font-size: 13px;
+        }
+
+
+        .price {
+            font-weight: bold;
+
+            font-size: 14px;
+        }
+
+
+        .discount {
+            color: #03a685;
+
+            font-size: 12px;
+
+            margin-left: 5px;
+        }
+
+
+        .heart {
+            position: absolute;
+
+            top: 10px;
+
+            right: 10px;
+
+            background: white;
+
+            border: none;
+
+            border-radius: 50%;
+
+            width: 35px;
+
+            height: 35px;
+
+            cursor: pointer;
+
+            font-size: 18px;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <header class="header">
+
+        <div class="logo">
+            MYNTRA
+        </div>
+
+
+        <nav class="navigation">
+
+            <a href="#">ALL</a>
+
+            <a href="men.html">
+                MEN
+            </a>
+
+            <a href="#">
+                WOMEN
+            </a>
+
+            <a href="#">
+                KIDS
+            </a>
+
+            <a href="#">
+                HOME
+            </a>
+
+            <a href="#">
+                BEAUTY
+            </a>
+
+            <a href="#">
+                GENZ
+            </a>
+
+        </nav>
+
+
+        <div class="search">
+
+            <input
+                type="text"
+                placeholder="Search for products, brands and more">
+
+        </div>
+
+    </header>
+
+    <section class="title">
+
+        <h1>
+            Men's Fashion
+        </h1>
+
+        <p>
+            Explore the latest trends in men's fashion
+        </p>
+
+    </section>
+
+    <div class="sub-category">
+
+        <div class="sub-category">
+
+    <a href="#" onclick="filterProducts('Muffler'); return false;">
+        Muffler
+    </a>
+
+    <a href="#" onclick="filterProducts('overcoat'); return false;">
+        Overcoat
+    </a>
+
+    <a href="#" onclick="filterProducts('Jacket'); return false;">
+        Jacket
+    </a>
+
+    <a href="#" onclick="filterProducts('Hoodie'); return false;">
+        Hoodie
+    </a>
+
+    <a href="#" onclick="filterProducts('Cardigan'); return false;">
+        Cardigan
+    </a>
+
+    <a href="#" onclick="filterProducts('Sweater'); return false;">
+        Sweater
+    </a>
+
+</div>
+    </div>
+
+
+    <div class="main">
+
+        <aside class="filter">
+
+            <h3>
+                FILTERS
+            </h3>
+
+
+            <div class="filter-box">
+
+                <h4>
+                    CATEGORIES
+                </h4>
+
+                <label>
+                    <input type="checkbox">
+                    T-Shirts
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Shirts
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Jeans
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Shoes
+                </label>
+
+            </div>
+
+
+
+            <div class="filter-box">
+
+                <h4>
+                    BRAND
+                </h4>
+
+                <label>
+                    <input type="checkbox">
+                    Nike
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Adidas
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Puma
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Roadster
+                </label>
+
+            </div>
+
+
+
+            <div class="filter-box">
+
+                <h4>
+                    PRICE
+                </h4>
+
+                <label>
+                    <input type="checkbox">
+                    ₹0 - ₹500
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    ₹500 - ₹1000
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    ₹1000 - ₹2000
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    ₹2000+
+                </label>
+
+            </div>
+
+
+
+            <div class="filter-box">
+
+                <h4>
+                    SIZE
+                </h4>
+
+                <label>
+                    <input type="checkbox">
+                    S
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    M
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    L
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    XL
+                </label>
+
+            </div>
+
+        </aside>
+
+        <section class="products">
+
+
+            <div class="products-top">
+
+                <h2>
+                    Men's Products
+                </h2>
+
+
+                <select class="sort">
+
+                    <option>
+                        Recommended
+                    </option>
+
+                    <option>
+                        Price: Low to High
+                    </option>
+
+                    <option>
+                        Price: High to Low
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            
+
+            <div class="product-grid" id="productGrid">
+
+
+    </div>
+
+<script>
+
+async function loadProducts() {
+
+    try {
+
+        const response = await fetch(
+            "http://127.0.0.1:5000/api/products"
+        );
+
+        const products = await response.json();
+
+        const productGrid =
+            document.getElementById("productGrid");
+
+
+        products.forEach(product => {
+
+            const card =
+                document.createElement("div");
+
+            card.className = "product-card";
+
+
+            card.innerHTML = `
+
+                <button class="heart">
+                    ♡
+                </button>
+
+                <img
+                    src="images/${product.image}"
+                    alt="${product.name}"
+                >
+
+                <div class="product-info">
+
+                    <h3>
+                        ${product.name}
+                    </h3>
+
+                    <p>
+                        Men's Fashion
+                    </p>
+
+                    <span class="price">
+                        ₹${product.price}
+                    </span>
+
+                    <span class="discount">
+                        ${product.discount}
+                    </span>
+
+                </div>
+
+            `;
+
+
+            productGrid.appendChild(card);
+
+        });
+
+    }
+
+    catch (error) {
+
+        console.error(
+            "Products load nahi hue:",
+            error
+        );
+
+    }
+
+}
+async function filterProducts(category) {
+
+    try {
+
+        const response = await fetch(
+            `http://127.0.0.1:5000/api/products?category=${category}`
+        );
+
+        const products = await response.json();
+
+        const productGrid =
+            document.getElementById("productGrid");
+
+        productGrid.innerHTML = "";
+
+        products.forEach(product => {
+
+            const card =
+                document.createElement("div");
+
+            card.className = "product-card";
+
+            card.innerHTML = `
+
+                <button class="heart">
+                    ♡
+                </button>
+
+                <img
+                    src="images/${product.image}"
+                    alt="${product.name}"
+                >
+
+                <div class="product-info">
+
+                    <h3>
+                        ${product.name}
+                    </h3>
+
+                    <p>
+                        Men's Fashion
+                    </p>
+
+                    <span class="price">
+                        ₹${product.price}
+                    </span>
+
+                    <span class="discount">
+                        ${product.discount}
+                    </span>
+
+                </div>
+
+            `;
+
+            productGrid.appendChild(card);
+
+        });
+
+    }
+
+    catch (error) {
+
+        console.error(
+            "Products not loaded:",
+            error
+        );
+
+    }
+
+}
+
+
+loadProducts();
+
+loadProducts();
+
+</script>
+</body>
+
+</html>

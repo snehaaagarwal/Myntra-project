@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form</title>
+    </head>
+    <body>
+       <fieldset>
+        <legend>Insta Login Page</legend>
+        <form>
+            <label>Username</label><br/>
+            <input type="Text" placeholder="enter your username" pattern="[a-zA-z]{3,41}" required><br/><br/>
+            <label>Password</label><br/>
+            <input type="password" placeholder="enter your password"><br/><br/>
+            <label>Gender</label><br/>
+            <input type="radio" value="male" name="gender"/>male
+            <input type="radio" value="female" name="gender"/>female
+            <br/><br/>
+            <label>Username name available</label><br/>
+            <input type="checkbox" value="abc123">abc123<br/>
+            <input type="checkbox" value="xyz456">xyz456<br/>
+            <input type="checkbox" value="fgh218">fgh218<br/><br/>
+            <label>Select your region</label><br/>
+            <select>
+                <option value="Asia">Asia</option>
+                <option value="Europe">Europe</option>
+                <option value="America">America</option>
+            </select><br/><br/>
+            <label>Select Country</label><br/>
+            <select>
+                <option value="---select---"></option>
+                <optgroup label="Asia">
+                    <option>India</option>
+                    <option>SriLanka</option>
+                </optgroup><br/><br/>
+                <optgroup label="Europe"><br/>
+                    <option>Switzerland</option>
+                    <option>France</option>
+                </optgroup><br/><br/>
+                <optgroup label="America">
+                    <option>Las Vegas</option>
+                    <option>California</option>
+                </optgroup>
+            </select><br/><br/>
+            <button type="submit">Submit</button>
+        </form>
+       </fieldset>
+       </body>
+       </html>

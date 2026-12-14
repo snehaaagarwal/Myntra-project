@@ -12,20 +12,144 @@
             </div>
             <div class="up">Login or Signup
                 <div class="form">
-                    <div class="number">
-                        
-                       <div class="code">+91<input type="tel" pattern="[0-9]{10}" placeholder="Mobile Number"/></div>
-                    <div class="check">
-                        <input type="checkbox" value="By continuing,I agree to the Terms of Use &
-                        Privacy Policy and I am above 18 years old."/>By continuing,I agree to the Terms of Use &
-                        Privacy Policy and I am above 18 years old.
-                    
-                    </div>
-                    </div>
+                   <div class="number">
+
+    <input
+        type="email"
+        id="email"
+        placeholder="Email Address"
+    />
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Password"
+    />
+
+    <div class="check">
+
+        <input
+            type="checkbox"
+            id="terms"
+        />
+
+        By continuing, I agree to the terms of use & privacy policy and I am above 18 years old.
+
+    </div>
+
+</div> 
 
                 </div>
             </div>
-            <button class="continue">Continue</button>
-        </div>
+            <button class="continue" id="loginButton">
+    Continue
+</button>
+<button onclick="signupUser()">
+    SIGN UP
+</button>
+<script>
+
+document.getElementById("loginButton").addEventListener("click", async function () {
+
+    const email = document.getElementById("email").value;
+    const password = document.getElementById("password").value;
+    const terms = document.getElementById("terms").checked;
+
+    if (!email || !password) {
+        alert("Email and password required");
+        return;
+    }
+
+    if (!terms) {
+        alert("Please accept the terms and privacy policy");
+        return;
+    }
+
+    try {
+
+        const response = await fetch(
+            "http://127.0.0.1:5000/api/login",
+            {
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+                    email: email,
+                    password: password
+                })
+            }
+        );
+
+        const data = await response.json();
+
+        if (response.ok) {
+
+            localStorage.setItem("token", data.token);
+
+            alert("Login successful!");
+
+            window.location.href = "myntra.html";
+
+        } else {
+
+            alert(data.message);
+
+        }
+
+    } catch (error) {
+
+        console.log("Login error:", error);
+
+        alert("Connection failed");
+
+    }
+
+});
+async function signupUser() {
+
+    const name = prompt("Enter your name:");
+    const email = prompt("Enter your email:");
+    const password = prompt("Enter your password:");
+
+    if (!name || !email || !password) {
+        alert("All fields are required");
+        return;
+    }
+
+    try {
+
+        const response = await fetch(
+            "http://127.0.0.1:5000/api/signup",
+            {
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify({
+                    name: name,
+                    email: email,
+                    password: password
+                })
+            }
+        );
+
+        const data = await response.json();
+
+        alert(data.message);
+
+    } catch (error) {
+
+        console.log("Signup error:", error);
+
+        alert("Connection Failed");
+
+    }
+}
+</script>
     </body>
 </html>
